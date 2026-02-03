@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SK | Dev & Tech Lab</title>
+    
+    <!-- SEO & Metadatos -->
+    <meta name="description" content="Portafolio profesional de Antonio SK. Desarrollador de Software y Especialista en Hardware. Soluciones avanzadas en código y reparación técnica." />
+    <meta name="keywords" content="Antonio SK, Desarrollo Web, React, FRP, Bypass, Reparación de Celulares, Ingeniería de Sistemas, CDMX" />
+    <meta property="og:title" content="SK | Dev & Tech Lab" />
+    <meta property="og:description" content="Soluciones avanzadas en código y hardware. Rescatando dispositivos y construyendo ecosistemas web." />
+    <meta property="og:type" content="website" />
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+      body {
+        font-family: 'Montserrat', sans-serif;
+        background-color: #0b0e14;
+        color: #ffffff;
+      }
+      .mono {
+        font-family: 'JetBrains Mono', monospace;
+      }
+      .custom-grid {
+        background-image: radial-gradient(rgba(0, 242, 255, 0.1) 1px, transparent 1px);
+        background-size: 30px 30px;
+      }
+      @keyframes float {
+        0% { transform: translateY(0px); }
+        50% { transform: translateY(-10px); }
+        100% { transform: translateY(0px); }
+      }
+      .float { animation: float 3s ease-in-out infinite; }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "react": "https://esm.sh/react@^19.2.4",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+    "react-dom": "https://esm.sh/react-dom@^19.2.4",
+    "react-router-dom": "https://esm.sh/react-router-dom@^6.22.3",
+    "lucide-react": "https://esm.sh/lucide-react@^0.563.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
